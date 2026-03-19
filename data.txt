@@ -1,0 +1,6 @@
+[['001', 'Alan Abakirov', 'APD-24-09-SE', '60134453423', ['Math', 'Python'], [7900, True]], ['002', 'Amir Abakirov', 'APD-24-09-SE', '60134453423', ['Math', 'Python', 'C++'], [7900, True]]]
+[['Math', [['001', 97, '99.6%'], ['002', 58, '100%']]], ['Python', [['001', 89, '100%'], ['002', 'NAN', 'NAN']]], ['C++', [['002', 'NAN', 'NAN']]], ['JS', []]]
+[['Yousuf Unid', 'password', 'Math'], ['Leo Di Caprio', 'password', 'Python']]
+['Alan “Abakirov', 'password']
+[['Dastan Maratov', 'password'], ['Alan Abakirov', 'password']]
+[['Dastan Maratov', 'password'], ['Alan Abakirov', 'password']]
